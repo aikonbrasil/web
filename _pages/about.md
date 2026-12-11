@@ -17,9 +17,9 @@ redirect_from:
     Since 2018 I have applied AI/ML to the physical and MAC layers.
   </p>
   <p>
-    <a class="btn btn--primary" href="{{ site.baseurl }}/files/dickcm_cv_30022026.pdf">Download CV</a>
-    <a class="btn btn--outline" href="{{ site.baseurl }}/files/dickcm_cv_30022026_short.pdf">Short CV (2 pages)</a>
-    <a class="btn btn--outline" href="{{ site.baseurl }}/publications/">Publications</a>
+    <a class="btn btn--primary" href="{{ site.baseurl }}/web/files/dickcm_cv_30022026.pdf">Download CV</a>
+    <a class="btn btn--outline" href="{{ site.baseurl }}/web/files/dickcm_cv_30022026_short.pdf">Short CV (2 pages)</a>
+    <a class="btn btn--outline" href="{{ site.baseurl }}/web/publications/">Publications</a>
   </p>
 </div>
 
@@ -37,7 +37,7 @@ redirect_from:
   <div class="card">
     <h3>Associated ID for AI/ML positioning</h3>
     <p>Concept addressing a consistency problem, including PRU measurements. Pursued through RAN1 despite limited early support and specified during maintenance.</p>
-    <a href="{{ site.baseurl }}/3gpp/">3GPP work &rarr;</a>
+    <a href="{{ site.baseurl }}/web/3gpp/">3GPP work &rarr;</a>
   </div>
   <div class="card">
     <h3>Sparse DMRS for AI DMRS</h3>
@@ -47,7 +47,7 @@ redirect_from:
   <div class="card">
     <h3>AI/ML for physical and MAC layers</h3>
     <p>Research projects since 2018 applying artificial intelligence to wireless communications.</p>
-    <a href="{{ site.baseurl }}/publications/">Publications &rarr;</a>
+    <a href="{{ site.baseurl }}/web/publications/">Publications &rarr;</a>
   </div>
 </div>
 
