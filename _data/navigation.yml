@@ -1,25 +1,13 @@
-# main links links
 main:
   - title: "Publications"
     url: /publications/
-
+  - title: "3GPP"
+    url: /3gpp/
   - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching"
-    url: /teaching/    
-    
- # - title: "Portfolio"
- #   url: /portfolio/
-    
+    url: /talks/
   - title: "CV"
     url: /cv/
-
-  - title: "Tips"
+  - title: "Notes"
     url: /tips-blog/
-
-  - title: "State of the Art"
-    url: /knowhow/
-
-  - title: "Blog Posts"
-    url: /blog/
+# Teaching (/teaching/) and State of the Art (/knowhow/) are still reachable by URL.
+# Add them back here if you want them in the menu.
