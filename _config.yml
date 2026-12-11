@@ -9,8 +9,8 @@
 locale                   : "en-US"
 title                    : "Dick Carrillo Melgarejo"
 title_separator          : "-"
-name                     : &name "Dick Carrillo Melgarejo"
-description              : "RAN1 delegate and researcher in 5G-Advanced and 6G: AI/ML for the air interface, positioning and reference signals."
+name                     : "Dick Carrillo Melgarejo"
+description              : "RAN1 delegate and researcher in 5G-Advanced and 6G: Phy Layer, positioning and reference signals."
 url                      : https://aikonbrasil.github.io/web # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://aikonbrasil.github.io/web/"
@@ -57,7 +57,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : 
 facebook:
   username               :
   app_id                 :
