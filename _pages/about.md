@@ -42,7 +42,7 @@ redirect_from:
   <div class="card">
     <h3>Sparse DMRS for AI DMRS</h3>
     <p>Promoted the endorsed option for AI DMRS in both UL and DL, with weekly coordination, IPR curation and a shared results-collection format.</p>
-    <a href="{{ site.baseurl }}/3gpp/">3GPP work &rarr;</a>
+    <a href="{{ site.baseurl }}/web/3gpp/">3GPP work &rarr;</a>
   </div>
   <div class="card">
     <h3>AI/ML for physical and MAC layers</h3>
