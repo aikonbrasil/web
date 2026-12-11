@@ -10,8 +10,8 @@ redirect_from:
 {% include base_path %}
 
 
-[Full CV Version]({{ site.baseurl }}/web/files/dickcm_cv_09122026.pdf)
-[Short CV Version]({{ site.baseurl }}/web/files/dickcm_cv_09122026_short.pdf)
+* [Full CV Version]({{ site.baseurl }}/web/files/dickcm_cv_09122026.pdf)
+* [Short CV Version]({{ site.baseurl }}/web/files/dickcm_cv_09122026_short.pdf)
 
 
 Education
@@ -78,7 +78,3 @@ Service and leadership
 * Wireless Communication Platform at CPqD (Leading)  (2014-2018)
 * Volunteer activities at IEEE in a diversity of positions at Regional and local level
 
-Detailed CV
-======
-* [Full CV Version](http://aikonbrasil.github.io/web/files/cv.pdf)
-* [Short CV Version](http://aikonbrasil.github.io/web/files/cv_short.pdf)
