@@ -9,7 +9,7 @@ main:
     url: /cv/
   - title: "Notes"
     url: /tips-blog/
-  -title: "blog"
-    url: /blog/
+#  -title: "blog"
+#    url: /blog/
 # Teaching (/teaching/) and State of the Art (/knowhow/) are still reachable by URL.
 # Add them back here if you want them in the menu.
