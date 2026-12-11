@@ -9,10 +9,9 @@ redirect_from:
 
 {% include base_path %}
 
-[Full CV Version](http://aikonbrasil.github.io/web/files/cv.pdf) - 
-[Short CV Version](http://aikonbrasil.github.io/web/files/cv_short.pdf)
 
-[OTHER CV]({{ site.baseurl }}/web/files/dickcm_cv_30022026.pdf)
+[Full CV Version]({{ site.baseurl }}/web/files/dickcm_cv_09122026.pdf)
+[Short CV Version]({{ site.baseurl }}/web/files/dickcm_cv_09122026_short.pdf)
 
 
 Education
