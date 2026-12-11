@@ -27,9 +27,8 @@ redirect_from:
   <div class="stat"><span class="stat__num">18+</span><span class="stat__label">years in R&amp;D</span></div>
   <div class="stat"><span class="stat__num">Rel-18/19/20</span><span class="stat__label">3GPP RAN1 releases</span></div>
   <div class="stat"><span class="stat__num">8+</span><span class="stat__label">years sub-1&nbsp;GHz LTE products</span></div>
-  <!-- TODO: add a publications card with your real count, e.g.
-  <div class="stat"><span class="stat__num">NN</span><span class="stat__label">peer-reviewed papers</span></div>
-  -->
+  <!-- TODO: add a publications card with your real count, e.g. -->
+  <div class="stat"><span class="stat__num">+50</span><span class="stat__label">peer-reviewed papers</span></div>
 </div>
 
 ## Selected work
