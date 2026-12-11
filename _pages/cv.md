@@ -12,21 +12,29 @@ redirect_from:
 [Full CV Version](http://aikonbrasil.github.io/web/files/cv.pdf) - 
 [Short CV Version](http://aikonbrasil.github.io/web/files/cv_short.pdf)
 
+[OTHER CV]({{ site.baseurl }}/web/files/dickcm_cv_30022026.pdf)
+
 
 Education
 ======
-* B.S. in Electrical and Electronics Engineering, San Marcos National University, 2004
-* M.S. in Electrical Engineering, the Pontifical Catholic University of Rio de Janeiro, 2008
-* Ph.D in Electrical Engineering, UNICAMP, September 2023 (expected)
-* Doctor in Technology, LUT University, September 2023 (expected)
+* B.S. in Electrical and Electronics Engineering, San Marcos National University, 2004.
+* M.S. in Electrical Engineering, the Pontifical Catholic University of Rio de Janeiro, 2008.
+* Ph.D in Electrical Engineering, UNICAMP, September 2023.
+* Doctor in Technology, LUT University, September 2023.
 
 Work experience
 ======
-* 2022 - On going: Senior Standardization Specialist in AIML
-    * Nokia Solutions & Networks
+* 2025 - On going: Senior Standardization Specialist in RAN1 (PHY layer)
+    * Nokia Technologies Oy
     * Duties included: 
-      * RAN1 Delegate in 3GPP Rel. 18 Study Item on AIML Air Interface
-      * RAN1 Delegate in 3GPP Rel. 19 Work Item on AIML Air Interface
+      * RAN1 Delegate in 3GPP Rel. 18 Study Item on Positioning.
+      * RAN1 Delegate in 3GPP Rel. 19 Work Item on Positioning.
+
+* 2022 - 2025 Senior Standardization Specialist in RAN1 (PHY layer)
+    * Nokia Solutions & Networks Oy
+    * Duties included: 
+      * RAN1 Delegate in 3GPP Rel. 18 Study Item on Positioning.
+      * RAN1 Delegate in 3GPP Rel. 19 Work Item on Positioning.
 
 * 2018 - On going: Researcher
   * LUT University (Lappeenranta University of Technology)
