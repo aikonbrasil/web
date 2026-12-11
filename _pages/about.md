@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <div class="hero">
-  <p class="hero__eyebrow">RAN1 Delegate at Nokia &middot; 5G-Advanced and 6G</p>
+  <p class="hero__eyebrow">3GPP RAN1 Delegate at Nokia &middot; 5G-Advanced and 6G</p>
   <h2 class="hero__title">I turn wireless research into 3GPP standards.</h2>
   <p class="hero__lead">
     Electronic engineer with a Master's and a Ph.D. in Electrical Engineering (wireless communications),
@@ -38,17 +38,17 @@ redirect_from:
   <div class="card">
     <h3>Associated ID for AI/ML positioning</h3>
     <p>Concept addressing a consistency problem, including PRU measurements. Pursued through RAN1 despite limited early support and specified during maintenance.</p>
-    <a href="{{ site.baseurl }}/3gpp/">3GPP work &rarr;</a>
+    <a href="{{ site.baseurl }}/web/3gpp/">3GPP work &rarr;</a>
   </div>
   <div class="card">
     <h3>Sparse DMRS for AI DMRS</h3>
     <p>Promoted the endorsed option for AI DMRS in both UL and DL, with weekly coordination, IPR curation and a shared results-collection format.</p>
-    <a href="{{ site.baseurl }}/3gpp/">3GPP work &rarr;</a>
+    <a href="{{ site.baseurl }}/web/3gpp/">3GPP work &rarr;</a>
   </div>
   <div class="card">
     <h3>AI/ML for physical and MAC layers</h3>
-    <p>Research projects since 2018 applying artificial intelligence to wireless communications.</p>
-    <a href="{{ site.baseurl }}/publications/">Publications &rarr;</a>
+    <p>Research projects since 2018 applying artificial intelligence to physical layer features in wireless communications.</p>
+    <a href="{{ site.baseurl }}/web/publications/">Publications &rarr;</a>
   </div>
 </div>
 
