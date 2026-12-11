@@ -15,4 +15,4 @@ author_profile: true
   {% include archive-single.html %}
 {% endfor %}
 
-**More publications and further details can be found in my** [Full CV Version](http://aikonbrasil.github.io/web/files/dickcm_cv_30022026.pdf)
+**More publications and further details can be found in my** [Full CV Version]({{ site.baseurl }}/web/files/dickcm_cv_09122026.pdf)
