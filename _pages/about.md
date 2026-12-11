@@ -17,19 +17,19 @@ redirect_from:
     Since 2018 I have applied AI/ML to the physical and MAC layers.
   </p>
   <p>
-    <a class="btn btn--primary" href="{{ site.baseurl }}/files/dickcm_cv_30022026.pdf">Download CV</a>
-    <a class="btn btn--outline" href="{{ site.baseurl }}/files/dickcm_cv_30022026_short.pdf">Short CV (2 pages)</a>
-    <a class="btn btn--outline" href="{{ site.baseurl }}/publications/">Publications</a>
+    <a class="btn btn--primary" href="{{ site.baseurl }}/web/files/dickcm_cv_30022026.pdf">Download CV</a>
+    <a class="btn btn--outline" href="{{ site.baseurl }}/web/files/dickcm_cv_30022026_short.pdf">Short CV (2 pages)</a>
+    <a class="btn btn--outline" href="{{ site.baseurl }}/web/publications/">Publications</a>
   </p>
 </div>
 
 <div class="stats">
   <div class="stat"><span class="stat__num">18+</span><span class="stat__label">years in R&amp;D</span></div>
-  <div class="stat"><span class="stat__num">Rel-18/19/20</span><span class="stat__label">3GPP RAN1 releases</span></div>
-  <div class="stat"><span class="stat__num">8+</span><span class="stat__label">years sub-1&nbsp;GHz LTE products</span></div>
-  <!-- TODO: add a publications card with your real count, e.g.
-  <div class="stat"><span class="stat__num">NN</span><span class="stat__label">peer-reviewed papers</span></div>
-  -->
+  <div class="stat"><span class="stat__num">Rel-18/19/20</span><span class="stat__label"> 3GPP RAN1 releases</span></div>
+  <div class="stat"><span class="stat__num">8+</span><span class="stat__label">years R&amp;D of sub-1&nbsp;GHz LTE products</span></div>
+  <!-- TODO: add a publications card with your real count, e.g.-->
+  <div class="stat"><span class="stat__num">50+</span><span class="stat__label">peer-reviewed papers</span></div>
+  
 </div>
 
 ## Selected work
