@@ -51,6 +51,7 @@ redirect_from:
   </div>
 </div>
 
+<p> </p>
 <p class="scholar-line">
   Full publication list on
   <a href="https://scholar.google.com.br/citations?user=sch-uLwAAAAJ&hl=en">Google Scholar</a>
